@@ -1,9 +1,9 @@
 module github.com/exgamer/gosdk-sentry-core
 
-go 1.27.3
+go 1.27.4
 
 require (
-	github.com/exgamer/gosdk-core v1.3.0
+	github.com/exgamer/gosdk-core v1.3.1
 	github.com/getsentry/sentry-go v0.50.0
 )
 
